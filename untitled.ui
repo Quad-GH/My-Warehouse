@@ -1,0 +1,1171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Window</class>
+ <widget class="QMainWindow" name="Window">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1364</width>
+    <height>693</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Something wierd as hell</string>
+  </property>
+  <property name="windowIcon">
+   <iconset>
+    <normaloff>Icons/eye.png</normaloff>Icons/eye.png</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color:qlineargradient(spread:pad, x1:0.2, y1:0, x2:0, y2:1, stop:0.1 rgb(46, 46, 38), stop:1 rgb(32, 37, 38))</string>
+  </property>
+  <property name="tabShape">
+   <enum>QTabWidget::Triangular</enum>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout_3">
+    <item>
+     <widget class="QFrame" name="General_frame">
+      <property name="styleSheet">
+       <string notr="true">background-color: none;</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_3">
+       <item row="0" column="0">
+        <widget class="QFrame" name="Options">
+         <property name="enabled">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: rgba(0, 0, 0, 100);
+border:3px solid rgba(218, 231, 237, 50)</string>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_5">
+          <item>
+           <widget class="QLabel" name="label">
+            <property name="font">
+             <font>
+              <family>Consolas</family>
+              <pointsize>26</pointsize>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color: rgba(0, 0, 0, 0);
+color: rgb(218, 231, 237);
+border: none;
+</string>
+            </property>
+            <property name="text">
+             <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;--Общее--&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Greetings_btn">
+            <property name="font">
+             <font>
+              <family>Consolas</family>
+              <pointsize>24</pointsize>
+              <weight>50</weight>
+              <italic>false</italic>
+              <bold>false</bold>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color: rgba(0, 0, 0, 80);
+color: rgb(218, 231, 237);
+border:3px solid rgb(218, 231, 237);
+border-radius: 5px;
+selection-color: rgb(50, 54, 56);
+selection-background-color: rgb(216, 230, 237);
+padding: 5px</string>
+            </property>
+            <property name="text">
+             <string>Добро пожаловать!</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Settings_btn">
+            <property name="font">
+             <font>
+              <family>Consolas</family>
+              <pointsize>24</pointsize>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color: rgba(0, 0, 0, 80);
+color: rgb(218, 231, 237);
+border:3px solid rgb(218, 231, 237);
+border-radius: 5px;
+selection-color: rgb(50, 54, 56);
+selection-background-color: rgb(216, 230, 237);
+padding: 5px</string>
+            </property>
+            <property name="text">
+             <string>Настройки</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer_2">
+            <property name="orientation">
+             <enum>Qt::Vertical</enum>
+            </property>
+            <property name="sizeType">
+             <enum>QSizePolicy::Minimum</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="label_2">
+            <property name="font">
+             <font>
+              <family>Consolas</family>
+              <pointsize>26</pointsize>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color: rgba(0, 0, 0, 0);
+color: rgb(218, 231, 237);
+border: none;
+</string>
+            </property>
+            <property name="text">
+             <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;--Таблицы--&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Goods_btn">
+            <property name="font">
+             <font>
+              <family>Consolas</family>
+              <pointsize>24</pointsize>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color: rgba(0, 0, 0, 80);
+color: rgb(218, 231, 237);
+border:3px solid rgb(218, 231, 237);
+border-radius: 5px;
+selection-color: rgb(50, 54, 56);
+selection-background-color: rgb(216, 230, 237);
+padding: 5px</string>
+            </property>
+            <property name="text">
+             <string>Товары</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Warehouse_btn">
+            <property name="font">
+             <font>
+              <family>Consolas</family>
+              <pointsize>24</pointsize>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color: rgba(0, 0, 0, 80);
+color: rgb(218, 231, 237);
+border:3px solid rgb(218, 231, 237);
+border-radius: 5px;
+selection-color: rgb(50, 54, 56);
+selection-background-color: rgb(216, 230, 237);
+padding: 5px</string>
+            </property>
+            <property name="text">
+             <string>Склады</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Movements_btn">
+            <property name="font">
+             <font>
+              <family>Consolas</family>
+              <pointsize>24</pointsize>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color: rgba(0, 0, 0, 80);
+color: rgb(218, 231, 237);
+border:3px solid rgb(218, 231, 237);
+border-radius: 5px;
+selection-color: rgb(50, 54, 56);
+selection-background-color: rgb(216, 230, 237);
+padding: 5px</string>
+            </property>
+            <property name="text">
+             <string>Движения</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="verticalSpacer">
+            <property name="orientation">
+             <enum>Qt::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>40</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Exit_btn">
+            <property name="font">
+             <font>
+              <family>Consolas</family>
+              <pointsize>24</pointsize>
+              <weight>50</weight>
+              <italic>false</italic>
+              <bold>false</bold>
+             </font>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color: rgba(0, 0, 0, 80);
+color: rgb(218, 231, 237);
+border:3px solid rgb(218, 231, 237);
+border-radius: 5px;
+selection-color: rgb(50, 54, 56);
+selection-background-color: rgb(125, 14, 14);
+padding: 5px</string>
+            </property>
+            <property name="text">
+             <string>Выход</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QStackedWidget" name="Container_frame">
+         <property name="enabled">
+          <bool>true</bool>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: rgba(0, 0, 0, 30);
+border:3px solid rgba(218, 231, 237, 30)</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Raised</enum>
+         </property>
+         <property name="currentIndex">
+          <number>0</number>
+         </property>
+         <widget class="QWidget" name="Greetings_page_1">
+          <layout class="QVBoxLayout" name="verticalLayout">
+           <item>
+            <widget class="QTextBrowser" name="Greetings_text">
+             <property name="font">
+              <font>
+               <family>Microsoft JhengHei Light</family>
+               <pointsize>24</pointsize>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">background-color: rgba(0, 0, 0, 0);
+color: rgb(218, 231, 237);
+border:  none;
+border-bottom: 3px solid rgb(218, 231, 237);</string>
+             </property>
+             <property name="html">
+              <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Microsoft JhengHei Light'; font-size:24pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Consolas'; color:#dae7ed;&quot;&gt;Вас приветствует приложение для управления складскими запасами и процессами инвентаризации торгового предприятия.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="Controls_label">
+             <property name="font">
+              <font>
+               <family>Consolas</family>
+               <pointsize>26</pointsize>
+               <weight>75</weight>
+               <bold>true</bold>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">background-color: rgba(0, 0, 0, 0);
+color: rgb(218, 231, 237);
+border:  none;</string>
+             </property>
+             <property name="text">
+              <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;Управление&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QTextBrowser" name="Controls_text">
+             <property name="styleSheet">
+              <string notr="true">background-color: rgba(0, 0, 0, 0);
+color: rgb(218, 231, 237);
+border:  none;
+border-bottom: 3px solid rgb(218, 231, 237);</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="Settings_page_2">
+          <layout class="QVBoxLayout" name="verticalLayout_2">
+           <item>
+            <widget class="QLabel" name="Settings_label">
+             <property name="font">
+              <font>
+               <family>Consolas</family>
+               <pointsize>26</pointsize>
+               <weight>75</weight>
+               <bold>true</bold>
+              </font>
+             </property>
+             <property name="layoutDirection">
+              <enum>Qt::LeftToRight</enum>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">background-color: rgba(0, 0, 0, 0);
+color: rgb(218, 231, 237);
+border: none;
+border-top: 3px solid rgb(218, 231, 237);</string>
+             </property>
+             <property name="text">
+              <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;Настройки&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="Settings_frame">
+             <property name="styleSheet">
+              <string notr="true">border: none;
+border-bottom: 3px solid rgb(218, 231, 237);
+background-color: rgba(0,0,0,0);
+</string>
+             </property>
+             <property name="frameShape">
+              <enum>QFrame::StyledPanel</enum>
+             </property>
+             <property name="frameShadow">
+              <enum>QFrame::Raised</enum>
+             </property>
+             <layout class="QGridLayout" name="gridLayout_5">
+              <item row="1" column="0">
+               <widget class="QCheckBox" name="Fullscreen_opn">
+                <property name="font">
+                 <font>
+                  <family>Corbel</family>
+                  <pointsize>36</pointsize>
+                  <weight>50</weight>
+                  <bold>false</bold>
+                 </font>
+                </property>
+                <property name="contextMenuPolicy">
+                 <enum>Qt::CustomContextMenu</enum>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QCheckBox{
+	color: rgb(218, 231, 237);
+	background-color: none;
+	border: none;
+	margin: 10px;
+	}
+QCheckBox:indicator:unchecked{
+	background-color: rgba(0, 0, 0, 100);
+	border: 3px solid rgb(218, 231, 237);
+	border-radius: 5px;
+	width: 36px;
+	height: 36px;
+	}
+QCheckBox:indicator:checked{
+	background-color: rgba(0, 0, 0, 100);
+	border: 3px solid rgb(218, 231, 237);
+	border-radius: 5px;
+	width: 36px;
+	height: 36px;
+	image: url(icons/opn_1.png)
+	}</string>
+                </property>
+                <property name="text">
+                 <string>Полноэкранный режим</string>
+                </property>
+                <property name="checked">
+                 <bool>false</bool>
+                </property>
+               </widget>
+              </item>
+              <item row="2" column="0">
+               <spacer name="verticalSpacer_3">
+                <property name="orientation">
+                 <enum>Qt::Vertical</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>20</width>
+                  <height>40</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item row="2" column="1">
+               <spacer name="horizontalSpacer">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>95</width>
+                  <height>458</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="Goods_page_3">
+          <layout class="QVBoxLayout" name="verticalLayout_4">
+           <item>
+            <widget class="QLabel" name="Goods_lbl">
+             <property name="font">
+              <font>
+               <family>Consolas</family>
+               <pointsize>24</pointsize>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">background-color: rgba(0, 0, 0, 0);
+color: rgb(218, 231, 237);
+border: none;
+border-top: 3px solid rgb(218, 231, 237);</string>
+             </property>
+             <property name="text">
+              <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Товары&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QTableWidget" name="Goods_table">
+             <property name="font">
+              <font>
+               <family>Consolas</family>
+               <pointsize>24</pointsize>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QTableWidget{
+	border: none;
+	color: rgb(218, 231, 237);
+	background-color: rgba(0, 0, 0, 90);
+}
+
+QTableWidget:item{
+	border: none;	
+	border-left: 3px solid rgb(218, 231, 237);
+	background-color: rgba(0, 0, 0, 0);
+	padding: 9px;
+}
+
+QTableWidget:item:selected{
+	background-color: rgba(255, 255, 255, 100);
+}
+
+QHeaderView{
+	border: none;	
+	background-color: rgba(0, 0, 0, 0);
+}
+
+QHeaderView:section{
+	border: none;
+	border-left:3px solid rgb(218, 231, 237);
+	border-bottom:3px solid rgb(218, 231, 237);
+	background-color: rgba(0, 0, 0, 0);
+    color: rgb(218, 231, 237);
+	font-family: consolas;
+	font-size: 24px;
+    padding: 5px;
+}</string>
+             </property>
+             <property name="selectionBehavior">
+              <enum>QAbstractItemView::SelectRows</enum>
+             </property>
+             <property name="showGrid">
+              <bool>false</bool>
+             </property>
+             <attribute name="verticalHeaderVisible">
+              <bool>false</bool>
+             </attribute>
+             <row>
+              <property name="text">
+               <string>Копируй это</string>
+              </property>
+              <property name="font">
+               <font>
+                <family>Consolas</family>
+                <pointsize>24</pointsize>
+               </font>
+              </property>
+              <property name="textAlignment">
+               <set>AlignCenter</set>
+              </property>
+             </row>
+             <column>
+              <property name="text">
+               <string>ID</string>
+              </property>
+              <property name="background">
+               <color alpha="0">
+                <red>0</red>
+                <green>0</green>
+                <blue>0</blue>
+               </color>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Артикул</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Название</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Тип</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Цена закупки</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Цена продажи</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="Goods_CRUD_frame">
+             <property name="styleSheet">
+              <string notr="true">border: none;
+border-top: 3px solid rgb(218, 231, 237);
+background-color: rgba(0, 0, 0, 0)</string>
+             </property>
+             <property name="frameShape">
+              <enum>QFrame::StyledPanel</enum>
+             </property>
+             <property name="frameShadow">
+              <enum>QFrame::Raised</enum>
+             </property>
+             <layout class="QHBoxLayout" name="horizontalLayout">
+              <item>
+               <widget class="QPushButton" name="Goods_btn_add">
+                <property name="font">
+                 <font>
+                  <family>Consolas</family>
+                  <pointsize>24</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color: rgb(255, 255, 255);
+border: 3px, solid rgb(255, 255, 255);
+border-radius: 5px</string>
+                </property>
+                <property name="text">
+                 <string>Добавить</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="Goods_btn_redact">
+                <property name="font">
+                 <font>
+                  <family>Consolas</family>
+                  <pointsize>24</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color: rgb(255, 255, 255);
+border: 3px, solid rgb(255, 255, 255);
+border-radius: 5px</string>
+                </property>
+                <property name="text">
+                 <string>Редактировать</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="Goods_btn_delete">
+                <property name="font">
+                 <font>
+                  <family>Consolas</family>
+                  <pointsize>24</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color: rgb(255, 255, 255);
+border: 3px, solid rgb(255, 255, 255);
+border-radius: 5px</string>
+                </property>
+                <property name="text">
+                 <string>Удалить</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="horizontalSpacer_2">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeType">
+                 <enum>QSizePolicy::Minimum</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>200</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLineEdit" name="Goods_search_edit">
+                <property name="font">
+                 <font>
+                  <family>Consolas</family>
+                  <pointsize>-1</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QLineEdit {
+    background-color: rgba(0, 0, 0, 80);
+    color: rgb(218, 231, 237);
+    border: 2px solid rgb(218, 231, 237);
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-family: Consolas;
+    font-size: 16px;
+    min-width: 180px;
+}
+QLineEdit:focus {
+    border: 2px solid rgb(46, 204, 113);
+}</string>
+                </property>
+                <property name="text">
+                 <string/>
+                </property>
+                <property name="placeholderText">
+                 <string>Поиск...</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="Warehouse_page_4">
+          <layout class="QVBoxLayout" name="verticalLayout_6">
+           <item>
+            <widget class="QLabel" name="Warehouse_lbl">
+             <property name="font">
+              <font>
+               <family>Consolas</family>
+               <pointsize>24</pointsize>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">background-color: rgba(0, 0, 0, 0);
+color: rgb(218, 231, 237);
+border: none;
+border-top: 3px solid rgb(218, 231, 237);</string>
+             </property>
+             <property name="text">
+              <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Склады&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QTableWidget" name="Warehouse_table">
+             <property name="font">
+              <font>
+               <family>Consolas</family>
+               <pointsize>24</pointsize>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QTableWidget{
+	border: none;
+	color: rgb(218, 231, 237);
+	background-color: rgba(0, 0, 0, 90);
+}
+
+QTableWidget:item{
+	border: none;	
+	border-left: 3px solid rgb(218, 231, 237);
+	background-color: rgba(0, 0, 0, 0);
+	padding: 9px;
+}
+
+QTableWidget:item:selected{
+	background-color: rgba(255, 255, 255, 100);
+}
+
+QHeaderView{
+	border: none;	
+	background-color: rgba(0, 0, 0, 0);
+}
+
+QHeaderView:section{
+	border: none;
+	border-left:3px solid rgb(218, 231, 237);
+	border-bottom:3px solid rgb(218, 231, 237);
+	background-color: rgba(0, 0, 0, 0);
+    color: rgb(218, 231, 237);
+	font-family: consolas;
+	font-size: 24px;
+    padding: 5px;
+}</string>
+             </property>
+             <property name="selectionBehavior">
+              <enum>QAbstractItemView::SelectRows</enum>
+             </property>
+             <property name="showGrid">
+              <bool>false</bool>
+             </property>
+             <attribute name="verticalHeaderVisible">
+              <bool>false</bool>
+             </attribute>
+             <row>
+              <property name="text">
+               <string>Копируй это</string>
+              </property>
+              <property name="font">
+               <font>
+                <family>Consolas</family>
+                <pointsize>24</pointsize>
+               </font>
+              </property>
+              <property name="textAlignment">
+               <set>AlignCenter</set>
+              </property>
+             </row>
+             <column>
+              <property name="text">
+               <string>ID</string>
+              </property>
+              <property name="background">
+               <color alpha="0">
+                <red>0</red>
+                <green>0</green>
+                <blue>0</blue>
+               </color>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Название</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Адрес</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Телефон</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="Warehouse_CRUD_frame">
+             <property name="styleSheet">
+              <string notr="true">border: none;
+border-top: 3px solid rgb(218, 231, 237);
+background-color: rgba(0, 0, 0, 0)</string>
+             </property>
+             <property name="frameShape">
+              <enum>QFrame::StyledPanel</enum>
+             </property>
+             <property name="frameShadow">
+              <enum>QFrame::Raised</enum>
+             </property>
+             <layout class="QHBoxLayout" name="horizontalLayout_2">
+              <item>
+               <widget class="QPushButton" name="Warehouse_btn_add">
+                <property name="font">
+                 <font>
+                  <family>Consolas</family>
+                  <pointsize>24</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color: rgb(255, 255, 255);
+border: 3px, solid rgb(255, 255, 255);
+border-radius: 5px</string>
+                </property>
+                <property name="text">
+                 <string>Добавить</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="Warehouse_btn_redact">
+                <property name="font">
+                 <font>
+                  <family>Consolas</family>
+                  <pointsize>24</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color: rgb(255, 255, 255);
+border: 3px, solid rgb(255, 255, 255);
+border-radius: 5px</string>
+                </property>
+                <property name="text">
+                 <string>Редактировать</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="Warehouse_btn_delete">
+                <property name="font">
+                 <font>
+                  <family>Consolas</family>
+                  <pointsize>24</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color: rgb(255, 255, 255);
+border: 3px, solid rgb(255, 255, 255);
+border-radius: 5px</string>
+                </property>
+                <property name="text">
+                 <string>Удалить</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="horizontalSpacer_3">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeType">
+                 <enum>QSizePolicy::Minimum</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>200</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLineEdit" name="Warehouse_search_edit">
+                <property name="font">
+                 <font>
+                  <family>Consolas</family>
+                  <pointsize>-1</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QLineEdit {
+    background-color: rgba(0, 0, 0, 80);
+    color: rgb(218, 231, 237);
+    border: 2px solid rgb(218, 231, 237);
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-family: Consolas;
+    font-size: 16px;
+    min-width: 180px;
+}
+QLineEdit:focus {
+    border: 2px solid rgb(46, 204, 113);
+}</string>
+                </property>
+                <property name="text">
+                 <string/>
+                </property>
+                <property name="placeholderText">
+                 <string>Поиск...</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="Movements_page_5">
+          <layout class="QVBoxLayout" name="verticalLayout_7">
+           <item>
+            <widget class="QLabel" name="Movements_lbl">
+             <property name="font">
+              <font>
+               <family>Consolas</family>
+               <pointsize>24</pointsize>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">background-color: rgba(0, 0, 0, 0);
+color: rgb(218, 231, 237);
+border: none;
+border-top: 3px solid rgb(218, 231, 237);</string>
+             </property>
+             <property name="text">
+              <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Движения&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QTableWidget" name="Movements_table">
+             <property name="font">
+              <font>
+               <family>Consolas</family>
+               <pointsize>24</pointsize>
+              </font>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QTableWidget{
+	border: none;
+	color: rgb(218, 231, 237);
+	background-color: rgba(0, 0, 0, 90);
+}
+
+QTableWidget:item{
+	border: none;	
+	border-left: 3px solid rgb(218, 231, 237);
+	background-color: rgba(0, 0, 0, 0);
+	padding: 9px;
+}
+
+QTableWidget:item:selected{
+	background-color: rgba(255, 255, 255, 100);
+}
+
+QHeaderView{
+	border: none;	
+	background-color: rgba(0, 0, 0, 0);
+}
+
+QHeaderView:section{
+	border: none;
+	border-left:3px solid rgb(218, 231, 237);
+	border-bottom:3px solid rgb(218, 231, 237);
+	background-color: rgba(0, 0, 0, 0);
+    color: rgb(218, 231, 237);
+	font-family: consolas;
+	font-size: 24px;
+    padding: 5px;
+}</string>
+             </property>
+             <property name="selectionBehavior">
+              <enum>QAbstractItemView::SelectRows</enum>
+             </property>
+             <property name="showGrid">
+              <bool>false</bool>
+             </property>
+             <attribute name="verticalHeaderVisible">
+              <bool>false</bool>
+             </attribute>
+             <row>
+              <property name="text">
+               <string>Копируй это</string>
+              </property>
+              <property name="font">
+               <font>
+                <family>Consolas</family>
+                <pointsize>24</pointsize>
+               </font>
+              </property>
+              <property name="textAlignment">
+               <set>AlignCenter</set>
+              </property>
+             </row>
+             <column>
+              <property name="text">
+               <string>ID</string>
+              </property>
+              <property name="background">
+               <color alpha="0">
+                <red>0</red>
+                <green>0</green>
+                <blue>0</blue>
+               </color>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Товар</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Склад</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Тип</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Количество</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Дата</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Документ</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="Movements_CRUD_frame">
+             <property name="styleSheet">
+              <string notr="true">border: none;
+border-top: 3px solid rgb(218, 231, 237);
+background-color: rgba(0, 0, 0, 0)</string>
+             </property>
+             <property name="frameShape">
+              <enum>QFrame::StyledPanel</enum>
+             </property>
+             <property name="frameShadow">
+              <enum>QFrame::Raised</enum>
+             </property>
+             <layout class="QHBoxLayout" name="horizontalLayout_3">
+              <item>
+               <widget class="QPushButton" name="Movements_btn_add">
+                <property name="font">
+                 <font>
+                  <family>Consolas</family>
+                  <pointsize>24</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color: rgb(255, 255, 255);
+border: 3px, solid rgb(255, 255, 255);
+border-radius: 5px</string>
+                </property>
+                <property name="text">
+                 <string>Добавить</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="Movements_btn_delete">
+                <property name="font">
+                 <font>
+                  <family>Consolas</family>
+                  <pointsize>24</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color: rgb(255, 255, 255);
+border: 3px, solid rgb(255, 255, 255);
+border-radius: 5px</string>
+                </property>
+                <property name="text">
+                 <string>Удалить</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="horizontalSpacer_4">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeType">
+                 <enum>QSizePolicy::Minimum</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>200</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLineEdit" name="Movements_search_edit">
+                <property name="font">
+                 <font>
+                  <family>Consolas</family>
+                  <pointsize>-1</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QLineEdit {
+    background-color: rgba(0, 0, 0, 80);
+    color: rgb(218, 231, 237);
+    border: 2px solid rgb(218, 231, 237);
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-family: Consolas;
+    font-size: 16px;
+    min-width: 180px;
+}
+QLineEdit:focus {
+    border: 2px solid rgb(46, 204, 113);
+}</string>
+                </property>
+                <property name="text">
+                 <string/>
+                </property>
+                <property name="placeholderText">
+                 <string>Поиск...</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
