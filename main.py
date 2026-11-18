@@ -22,6 +22,8 @@ def main():
     ui.setupUi(Window)
 
     icon_path = get_icon_path("eye.png")
+    app_icon = QtGui.QIcon(icon_path)
+    app.setWindowIcon(app_icon)
     if os.path.exists(icon_path):
         Window.setWindowIcon(QtGui.QIcon(icon_path))
     
