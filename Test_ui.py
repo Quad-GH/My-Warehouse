@@ -190,6 +190,10 @@ class Ui_Window(object):
         self.Controls_label.setObjectName("Controls_label")
         self.verticalLayout.addWidget(self.Controls_label)
         self.Controls_text = QtWidgets.QTextBrowser(self.Greetings_page_1)
+        font = QtGui.QFont()
+        font.setFamily("Consolas")
+        font.setPointSize(24)
+        self.Controls_text.setFont(font)
         self.Controls_text.setStyleSheet("background-color: rgba(0, 0, 0, 0);\n"
 "color: rgb(218, 231, 237);\n"
 "border:  none;\n"
@@ -705,6 +709,14 @@ class Ui_Window(object):
 "</style></head><body style=\" font-family:\'Microsoft JhengHei Light\'; font-size:24pt; font-weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:\'Consolas\'; color:#dae7ed;\">Вас приветствует приложение для управления складскими запасами и процессами инвентаризации торгового предприятия.</span></p></body></html>"))
         self.Controls_label.setText(_translate("Window", "<html><head/><body><p align=\"center\">Управление</p></body></html>"))
+        self.Controls_text.setHtml(_translate("Window", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:\'Consolas\'; font-size:24pt; font-weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-weight:600; color:#dae7ed;\">Shift+C</span><span style=\" color:#dae7ed;\">: Создать новую запись в таблице.</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-weight:600; color:#dae7ed;\">Shift+R</span><span style=\" color:#dae7ed;\">: Изменить запись в таблице.</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-weight:600; color:#dae7ed;\">Shift+D</span><span style=\" color:#dae7ed;\">: Удалить новую запись в таблице.</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-weight:600; color:#dae7ed;\">Ctrl+F</span><span style=\" color:#dae7ed;\">: Поиск.</span></p></body></html>"))
         self.Settings_label.setText(_translate("Window", "<html><head/><body><p align=\"center\">Настройки</p></body></html>"))
         self.Fullscreen_opn.setText(_translate("Window", "Полноэкранный режим"))
         self.Goods_lbl.setText(_translate("Window", "<html><head/><body><p align=\"center\"><span style=\" font-weight:600;\">Товары</span></p></body></html>"))
@@ -761,13 +773,3 @@ class Ui_Window(object):
         self.Movements_btn_add.setText(_translate("Window", "Добавить"))
         self.Movements_btn_delete.setText(_translate("Window", "Удалить"))
         self.Movements_search_edit.setPlaceholderText(_translate("Window", "Поиск..."))
-
-
-if __name__ == "__main__":
-    import sys
-    app = QtWidgets.QApplication(sys.argv)
-    Window = QtWidgets.QMainWindow()
-    ui = Ui_Window()
-    ui.setupUi(Window)
-    Window.show()
-    sys.exit(app.exec_())

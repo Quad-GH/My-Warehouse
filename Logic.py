@@ -593,6 +593,80 @@ def logic_load(window, ui):
             window.resizeEvent = custom_resize
 
 
+         # ========== НАСТРОЙКА ГОРЯЧИХ КЛАВИШ ==========
+    from PyQt5.QtWidgets import QShortcut
+    from PyQt5.QtGui import QKeySequence
+
+    # Список хоткеев для каждой таблицы:
+    # Добавить: Shift + C
+    # Редактировать: Shift + R (или Enter)
+    # Удалить: Shift + D (или Delete)
+    # Поиск: Ctrl + F
+
+    # --- Хоткеи для товаров (работают, когда фокус в таблице товаров или на кнопках вкладки) ---
+    if hasattr(ui, 'Goods_table'):
+        # Shift + C -> Добавить товар
+        sh_good_add = QShortcut(QKeySequence("Shift+C"), ui.Goods_table)
+        if hasattr(ui, 'Goods_btn_add'):
+            sh_good_add.activated.connect(show_add_good_dialog)
+
+        # Shift + R -> Редактировать товар
+        sh_good_edit = QShortcut(QKeySequence("Shift+R"), ui.Goods_table)
+        if hasattr(ui, 'Goods_btn_redact'):
+            sh_good_edit.activated.connect(edit_selected_good)
+
+        # Shift + D -> Удалить товар
+        sh_good_del = QShortcut(QKeySequence("Shift+D"), ui.Goods_table)
+        if hasattr(ui, 'Goods_btn_delete'):
+            sh_good_del.activated.connect(delete_selected_good)
+
+        # Ctrl+F -> Перевести фокус на строку поиска товаров
+        if hasattr(ui, 'Goods_search_edit'):
+            sh_good_search = QShortcut(QKeySequence("Ctrl+F"), ui.Goods_table)
+            sh_good_search.activated.connect(ui.Goods_search_edit.setFocus)
+
+
+    # --- Хоткеи для СКЛАДОВ ---
+    if hasattr(ui, 'Warehouse_table'):
+        # Shift + C -> Добавить склад
+        sh_wh_add = QShortcut(QKeySequence("Shift+C"), ui.Warehouse_table)
+        if hasattr(ui, 'Warehouse_btn_add'):
+            sh_wh_add.activated.connect(show_add_warehouse_dialog)
+
+        # Shift + R -> Редактировать склад
+        sh_wh_edit = QShortcut(QKeySequence("Shift+R"), ui.Warehouse_table)
+        if hasattr(ui, 'Warehouse_btn_redact'):
+            sh_wh_edit.activated.connect(edit_selected_warehouse)
+
+        # Shift + D -> Удалить склад
+        sh_wh_del = QShortcut(QKeySequence("Shift+D"), ui.Warehouse_table)
+        if hasattr(ui, 'Warehouse_btn_delete'):
+            sh_wh_del.activated.connect(delete_selected_warehouse)
+
+        # Ctrl+F -> Фокус на поиск складов
+        if hasattr(ui, 'Warehouse_search_edit'):
+            sh_wh_search = QShortcut(QKeySequence("Ctrl+F"), ui.Warehouse_table)
+            sh_wh_search.activated.connect(ui.Warehouse_search_edit.setFocus)
+
+
+    # --- Хоткеи для ДВИЖЕНИЙ ---
+    if hasattr(ui, 'Movements_table'):
+        # Shift + C -> Добавить движение
+        sh_mov_add = QShortcut(QKeySequence("Shift+C"), ui.Movements_table)
+        if hasattr(ui, 'Movements_btn_add'):
+            sh_mov_add.activated.connect(show_add_movement_dialog)
+
+        # Shift + D -> Удалить движение
+        sh_mov_del = QShortcut(QKeySequence("Shift+D"), ui.Movements_table)
+        if hasattr(ui, 'Movements_btn_delete'):
+            sh_mov_del.activated.connect(delete_selected_movement)
+
+        # Ctrl+F -> Фокус на поиск движений
+        if hasattr(ui, 'Movements_search_edit'):
+            sh_mov_search = QShortcut(QKeySequence("Ctrl+F"), ui.Movements_table)
+            sh_mov_search.activated.connect(ui.Movements_search_edit.setFocus)
+
+
     # ========== ИНИЦИАЛИЗАЦИЯ ТАБЛИЦ ==========
     goods_table_update()
     warehouse_table_update()

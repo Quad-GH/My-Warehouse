@@ -170,7 +170,7 @@ def UI_CSS_load(ui):
             border-radius: 5px;
             width: 36px;
             height: 36px;
-            image: url({icon_path_css});
+            image: url("{icon_path_css}");
         }}
         QCheckBox::indicator:checked:hover{{
             background-color: rgba(216, 230, 237, 30);
