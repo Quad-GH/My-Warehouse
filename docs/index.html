@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Warehouse</title>
+    <style>
+        .important_text {
+            color: rgb(154, 211, 211);
+        }
+
+        body {
+            font-family: "Russo One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: clamp(10pt, 2vw, 16pt);
+            color: rgb(255, 255, 255);
+            display: flex;
+            margin: 0px;
+            background-color: rgba(0, 0, 0, 0.726);
+            min-height: 100vh;
+        }
+
+        .disclaimer p {
+            font-size: clamp(4pt, 2vw, 10pt);
+            color: rgb(117, 117, 117);
+            padding: 24px;
+            margin: 0px;
+            text-align: center;
+            display: block;
+        }
+
+        main {
+            flex: 1;
+            min-width: 0;
+        }
+
+        main h1 {
+            text-align: left;
+            letter-spacing: 0.1em;
+            ;
+            margin: 16px;
+        }
+
+        main h2 {
+            font-family: "Russo One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        section {
+            font-family: "PT Sans", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            padding: 48px 0 48px;
+            margin: 0 32px 0 32px;
+            display: grid;
+            align-items: start;
+            gap: 32px;
+            border-top: 1px solid;
+        }
+
+        .section_1_about_app {
+            grid-template-columns: 1.4fr 0.6fr;
+        }
+
+        .section_1_about_app p {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 10px;
+            margin: 0px 0px 16px;
+            border-radius: 5px;
+        }
+
+        .text_column_1_features {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 10px;
+            margin: 0px 0px 16px;
+            border-radius: 5px;
+        }
+
+        .pic_1 {
+            display: block;
+            max-width: 100%;
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+
+        .section_2_how_to_use {
+            grid-template-columns: 0.5fr 1.5fr;
+            align-items: stretch;
+        }
+
+        .text_column_2_buttons {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .text_column_2_buttons button {
+            background: rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(220, 250, 255, 0.384);
+            border-radius: 5px;
+            font-family: "PT Sans", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: clamp(10pt, 2vw, 16pt);
+            color: rgb(255, 255, 255);
+            padding: 6px;
+            width: auto;
+            cursor: pointer;
+        }
+
+        .use_info {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .use_info h3 {
+            font-family: "Russo One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            color: rgb(154, 211, 211);
+            margin: 0px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgb(255, 255, 255);
+            display: none;
+        }
+
+        .use_info h3.active {
+            display: block;
+        }
+
+        .use_info ol {
+            display: none;
+        }
+
+        .use_info ol.active {
+            display: block;
+        }
+
+        .section_3_used_technologies {
+            grid-template-columns: 0.7fr 1.3fr;
+            align-items: center;
+        }
+
+        .text_column_3_used_tech {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 10px;
+            margin: 0px 0px 16px;
+            border-radius: 5px;
+        }
+
+        .text_column_3_used_tech ul {
+            display: flex;
+            flex-direction: column;
+            padding: 0px;
+            gap: 8px;
+            width: 100%;
+        }
+
+        .text_column_3_used_tech li {
+            padding: 8px;
+            display: flex;
+            flex-direction: row;
+            list-style: none;
+            justify-content: space-between;
+        }
+
+        .text_column_3_used_tech p {
+            margin: 0px;
+            text-align: end;
+        }
+
+        .text_column_3_used_tech div {
+            justify-items: center;
+        }
+
+        .used_tech_pics_list {
+            background-color: rgb(255, 255, 255);
+            padding: 32px 8px;
+            border-radius: 5px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+        }
+
+        .used_tech_pic {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .used_tech_pic img {
+            max-width: 150px;
+            height: auto;
+        }
+
+        .right_actions_pannel {
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            z-index: 9999;
+            box-shadow: -1px 0 10px rgba(0, 0, 0, 0.7);
+            display: flex;
+            flex-direction: column-reverse;
+            align-items: center;
+            width: max-content;
+            padding: 8px 8px;
+            border-left: 2px solid rgba(220, 250, 255, 0.384);
+            background-color: rgba(30 30 30);
+            box-sizing: border-box;
+        }
+
+        .right_actions_pannel ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            width: 100%;
+        }
+
+        .right_actions_pannel li {
+            text-align: center;
+            border-bottom: 1px solid rgba(220, 250, 255, 0.384);
+            padding: 8px;
+            cursor: pointer;
+        }
+
+        .right_actions_pannel_pics {
+            max-width: 48px;
+            filter: invert(48%) sepia(11%) saturate(355%) hue-rotate(141deg) brightness(91%) contrast(86%);
+            transform: translateZ(0);
+        }
+
+        .download_dialog {
+            border: 2px solid rgb(117, 117, 117);
+            background-color: rgb(30 30 30);
+            color: rgb(255, 255, 255);
+            box-shadow: -1px 0 10px rgba(0, 0, 0, 0.7);
+        }
+
+        .download_dialog::backdrop {
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+
+        .download_dialog h2 {
+            letter-spacing: 0.1em;
+        }
+
+        .download_dialog div {
+            display: flex;
+            justify-content: center;
+        }
+
+        .download_dicision {
+            font-family: "Russo One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: clamp(10pt, 2vw, 16pt);
+            background-color: rgb(117, 117, 117);
+            color: rgb(30 30 30);
+            border: none;
+            border-radius: 5px;
+            padding: 8px;
+            margin: 8px;
+            min-width: 100px;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px),
+        (pointer: coarse) {
+
+            .right_actions_pannel li:has(#download_trigger),
+            #confirm_download {
+                display: none !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                flex-direction: column;
+                font-size: 13pt;
+                padding-bottom: 64px;
+            }
+
+            .disclaimer p {
+                font-size: 9pt;
+                padding: 12px 16px;
+            }
+
+            main h1 {
+                margin: 12px 16px;
+                letter-spacing: 0.04em;
+            }
+
+            .section_1_about_app {
+                grid-template-columns: 1fr;
+                margin: 0 16px;
+                padding: 16px 0;
+                gap: 20px;
+            }
+
+            .section_2_how_to_use {
+                grid-template-columns: 1fr;
+                margin: 0 16px;
+                padding: 16px 0;
+                gap: 20px;
+            }
+
+            .text_column_2_buttons {
+                display: flex;
+                flex-direction: row;
+                justify-content: start;
+                flex-wrap: wrap;
+            }
+
+            .use_info {
+                height: auto;
+            }
+
+            .section_3_used_technologies {
+                grid-template-columns: 1fr;
+                margin: 0 16px;
+                padding: 16px 0;
+                gap: 20px;
+            }
+
+            .right_actions_pannel {
+                position: fixed;
+                top: auto;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                height: auto;
+                flex-direction: row;
+                justify-content: center;
+                border-left: none;
+                border-top: 2px solid rgba(220, 250, 255, 0.384);
+                padding: 8px 16px;
+            }
+
+            .right_actions_pannel ul {
+                flex-direction: row;
+                justify-content: space-around;
+            }
+
+            .right_actions_pannel li {
+                border-bottom: none;
+                flex: 1;
+                padding: 8px;
+            }
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Russo+One&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main>
+        <article class="disclaimer">
+            <p>Сайт для ПО "My Warehouse" является частью учебной работы. С учётом вышеописанного, прошу отнестись к
+                качеству
+                сайта с пониманием.</p>
+        </article>
+        <h1><span class="important_text">My Warehouse</span> - простое решение для склада</h1>
+        <section class="section_1_about_app">
+            <img class="pic_1" src="pictures/pic_1.png" alt="app screenshot">
+            <div class="text_column_1">
+                <h2>
+                    О приложении:
+                </h2>
+                <p>My Warehouse - приложение для локального составления записей о товарах, складах и документах
+                    прихода&nbsp;/&nbsp;расхода.
+                </p>
+                <h2>Возможности приложения:
+                </h2>
+                <div class="text_column_1_features">
+                    <ul>
+                        <li>Учёт товаров и остатков</li>
+                        <li>Управление несколькими складами</li>
+                        <li>Оформление прихода и расхода</li>
+                        <li>Быстрый поиск записей</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="section_2_how_to_use">
+            <div class="text_column_2">
+                <h2>
+                    Как им пользоваться?
+                </h2>
+                <div class="text_column_2_buttons">
+                    <button type="button" data-title="use_info_1" data-list="use_info_list_1">
+                        Создание записей
+                    </button>
+                    <button type="button" data-title="use_info_2" data-list="use_info_list_2">
+                        Редактирование записей
+                    </button>
+                    <button type="button" data-title="use_info_3" data-list="use_info_list_3">
+                        Удаление записей
+                    </button>
+                    <button type="button" data-title="use_info_4" data-list="use_info_list_4">
+                        Поиск
+                    </button>
+                </div>
+            </div>
+            <div class="use_info">
+                <h3 id="use_info_1">
+                    Создание записей:
+                </h3>
+                <h3 id="use_info_2">
+                    Редактирование записей:
+                </h3>
+                <h3 id="use_info_3">
+                    Удаление записей:
+                </h3>
+                <h3 id="use_info_4">
+                    Поиск:
+                </h3>
+                <div class="lists-block">
+                    <ol id="use_info_list_1">
+                        <li>Нажмите кнопку <b>"Добавить"</b> - откроется панель ввода данных.</li>
+                        <li>Введите необходимые данные и подтвердите ввод. Появится уведомление об успешном добавлении
+                            записи.</li>
+                        <li>Проверьте содержимое таблицы.</li>
+                    </ol>
+
+                    <ol id="use_info_list_2">
+                        <li>Выберите запись таблицы, которую хотите отредактировать, щелчком.</li>
+                        <li>Нажмите кнопку <b>"Редактировать"</b> - откроется панель ввода данных.</li>
+                        <li>Измените содержимое записи и подтвердите ввод.</li>
+                    </ol>
+
+                    <ol id="use_info_list_3">
+                        <li>Выберите запись таблицы, которую хотите удалить, щелчком.</li>
+                        <li>Нажмите кнопку <b>"Удалить"</b> - откроется уведомление с просьбой подтверждения ввода.</li>
+                    </ol>
+
+                    <ol id="use_info_list_4">
+                        <li>Введите текст в строку поиска. По содержимому поля ввода записи таблицы будут отфильтрованы.
+                        </li>
+                        <li>Останутся только те записи, в которых хотя бы у одного поля данные соответствуют вводу.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+        <section class="section_3_used_technologies">
+            <div class="text_column_3">
+                <h2>
+                    Использованные технологии:
+                </h2>
+                <div class="text_column_3_used_tech">
+                    <ul>
+                        <li><b>Язык программирования</b>
+                            <div>
+                                <p>Python</p>
+                            </div>
+                        </li>
+                        <li><b>Интерфейс</b>
+                            <p>PyQt5</p>
+                        </li>
+                        <li><b>База данных</b>
+                            <p>SQLite и SQLAlchemy</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="used_tech_pics_list">
+                <div class="used_tech_pic">
+                    <img src="pictures/pic_2.png" alt="Python logo">
+                </div>
+                <div class="used_tech_pic">
+                    <img src="pictures/pic_3.png" alt="PyQt5 logo">
+                </div>
+                <div class="used_tech_pic">
+                    <img src="pictures/pic_5.png" alt="SQLite logo">
+                </div>
+                <div class="used_tech_pic">
+                    <img src="pictures/pic_4.png" alt="SQLAlchemy logo">
+                </div>
+            </div>
+        </section>
+    </main>
+    <aside class="right_actions_pannel">
+        <ul>
+            <li><a href="https://github.com/Quad-GH/My-Warehouse"><img class="right_actions_pannel_pics"
+                        src="pictures/GitHub_Invertocat_Logo.webp" alt="project's repository"></a></li>
+            <li><a href="mailto:semenkiselev822@gmail.com"><img class="right_actions_pannel_pics"
+                        src="pictures/send_me_letter.png" alt="contact me via email"></a></li>
+            <li><a href="https://github.com/Quad-GH/My-Warehouse/releases/download/V.1.0.1/mywarehouse.setup.exe" download id="download_trigger"><img class="right_actions_pannel_pics"
+                        src="pictures/download_app.png" alt="download app"></a></li>
+        </ul>
+    </aside>
+    <dialog id="confirm_download" class="download_dialog">
+        <h2>
+            <span class="important_text">Подтверждение загрузки</span>
+        </h2>
+        <p>
+            Вы действительно хотите скачать установочный файл приложения "My Warehouse"?
+        </p>
+        <div>
+            <a href="https://github.com/Quad-GH/My-Warehouse/releases/download/V.1.0.1/mywarehouse.setup.exe" download id="approve_download" class="download_dicision">
+                Да
+            </a>
+            <button id="cancel_download" class="download_dicision">
+                Отмена
+            </button>
+        </div>
+    </dialog>
+    <script>
+        const buttons = document.querySelectorAll(".text_column_2_buttons button");
+        const titles = document.querySelectorAll(".use_info h3");
+        const lists = document.querySelectorAll(".use_info ol");
+
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                titles.forEach(title => title.classList.remove("active"));
+                lists.forEach(list => list.classList.remove("active"));
+
+
+                const targetTitle = document.getElementById(button.dataset.title);
+                const targetList = document.getElementById(button.dataset.list);
+
+                if (targetTitle) targetTitle.classList.add("active");
+                if (targetList) targetList.classList.add("active");
+            });
+        });
+    </script>
+    <script>
+            const downloadTrigger = document.getElementById("download_trigger");
+            const confirmDialog = document.getElementById("confirm_download");
+            const approveDownload = document.getElementById("approve_download");
+            const cancelDownload = document.getElementById("cancel_download");
+
+            function isMobileDevice() {
+                const isSmallScreen = window.innerWidth <= 768;
+                const isMobileUA = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+                const isTouchScreen = window.matchMedia("(pointer: coarse)").matches;
+                return isSmallScreen || isMobileUA || isTouchScreen;
+            }
+
+            downloadTrigger.addEventListener("click", (event) => {
+                event.preventDefault();
+
+                if (isMobileDevice()) {
+                    return;
+                }
+
+                confirmDialog.showModal();
+            });
+
+            approveDownload.addEventListener("click", (event) => {
+                if (isMobileDevice()) {
+                    event.preventDefault();
+                    confirmDialog.close();
+                    return;
+                }
+                setTimeout(() => {
+                    confirmDialog.close();
+                }, 150);
+            });
+
+            cancelDownload.addEventListener("click", () => {
+                confirmDialog.close();
+            });
+
+            confirmDialog.addEventListener("click", (event) => {
+                if (event.target === confirmDialog) {
+                    confirmDialog.close();
+                }
+            });
+        </script>
+</body>
+
+</html>
